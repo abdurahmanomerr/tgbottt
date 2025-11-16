@@ -1,0 +1,2 @@
+0 No Pneumonia disease detected
+1 Pneumonia disease detcted

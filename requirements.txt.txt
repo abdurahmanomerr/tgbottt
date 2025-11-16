@@ -1,0 +1,4 @@
+python-telegram-bot==13.14
+tensorflow==2.5.0
+numpy
+Pillow
